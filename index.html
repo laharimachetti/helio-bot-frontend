@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Helio Bot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= PAGE HEADER ================= -->
+<header class="page-header">
+    <div class="header-content">
+        <div class="logo">🤖 HELIO-BOT </div>
+        <div class="tagline">AI-Powered College Recommendation Assistant</div>
+    </div>
+</header>
+
+<!-- ================= MAIN CONTENT ================= -->
+<main class="app-wrapper">
+
+    <!-- LEFT BOT IMAGE -->
+    <div class="bot-side">
+        <img src="chatbot.png" alt="Helio Bot">
+    </div>
+
+    <!-- CHAT BOX -->
+    <div class="chat-container">
+
+        <div class="chat-header">
+            <div class="header-left">Helio Bot</div>
+            <div class="header-right">
+                <span class="status-dot"></span> Online
+            </div>
+        </div>
+
+        <div id="chatBox" class="chat-box">
+            <div class="message-row bot">
+                <div class="logo">🤖</div>
+                <div class="bot-msg">
+                    Hello! 👋<br>
+                    How can I assist you.
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-input">
+            <input type="text" id="userInput" placeholder="Type your message..." />
+            <button onclick="sendMessage()">➤</button>
+        </div>
+
+    </div>
+
+</main>
+
+<!-- ================= PAGE FOOTER ================= -->
+<footer class="page-footer">
+    © 2026 HelioBot • Built with FastAPI, NLP & SQL
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
